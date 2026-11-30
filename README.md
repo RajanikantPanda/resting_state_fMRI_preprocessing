@@ -2,7 +2,7 @@ Step 1: Follow FSL manual (MELODIC-FSL steps) to Preprocess and clean the fMRI d
 
 Step 2: After cleaning the fMRI .nii data (ie.e.,  running the flirt command) extract the timeseries by following steps:
 
-flirt -in $ATLAS -applyxfm -init $DIR/$name/reg/standard2example_func.mat -out
+1. flirt -in $ATLAS -applyxfm -init $DIR/$name/reg/standard2example_func.mat -out
 $DIR/$name/shen_$name -paddingsize 0.0 -interp nearestneighbour -ref
 $DIR/$name/reg/example_func.nii.gz
 You should have shen_$name.nii.gz files for all controls and patients.
