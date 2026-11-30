@@ -1,4 +1,4 @@
-Step 1: Follow FSL manual to Preprocess and clean the fMRI data using FSL gui
+Step 1: Follow FSL manual () to Preprocess and clean the fMRI data using FSL gui
 Step 2: After cleaning the fMRI .nii data (ie.e.,  running the flirt command) extract the timeseries by following steps:
 
 flirt -in $ATLAS -applyxfm -init $DIR/$name/reg/standard2example_func.mat -out
